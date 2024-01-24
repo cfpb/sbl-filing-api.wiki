@@ -12,7 +12,7 @@ classDiagram
       __tablename__ = "filing"
       filing: Mapped[str] = mapped_column#40;ForeignKey#40;"filing.id"#41;, primary_key=True#41;
       step: Mapped[str] = mapped_column#40;ForeignKey#40;"filing_step.step"#41;, primary_key=True#41;
-      submitter: Mapped[str]
+      user: Mapped[str]
    }
 
     class `FilingDAO(AuditMixin, Base):`{
