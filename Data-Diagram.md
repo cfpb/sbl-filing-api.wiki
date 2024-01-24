@@ -3,11 +3,23 @@
 title: Filing API Database Classes
 ---
 classDiagram
+    class `FilingStepDAO(Base):`{
+      __tablename__ = "filing_step"
+      step: Mapped[str] = mapped_column#40;primary_key=True#41;
+   }
+
+    class `CompletedFilingStepDAO(AuditMixin, Base):`{
+      __tablename__ = "filing"
+      filing: Mapped[str] = mapped_column#40;ForeignKey#40;"filing.id"#41;, primary_key=True#41;
+      step: Mapped[str] = mapped_column#40;ForeignKey#40;"filing_step.step"#41;, primary_key=True#41;
+      submitter: Mapped[str]
+   }
+
     class `FilingDAO(AuditMixin, Base):`{
       __tablename__ = "filing"
       id: Mapped[int] = mapped_column#40;primary_key=True, autoincrement=True#41;
       lei: Mapped[str]
-      state: Mapped[FilingState] = mapped_column#40;Enum#40;FilingState#41;#41;
+      completed_steps: Mapped[List[CompletedFilingStepDAO]] = relationship#40;#41;
       filing_period = Mapped[str] = mapped_column(ForeignKey#40;"filing_period.id"#41;#41;
       institution_snapshot_id = Mapped[str] # not sure what this is
    }
@@ -34,4 +46,6 @@ class `SubmissionDAO(AuditMixin, Base):`{
 }
 `FilingPeriodDAO(AuditMixin, Base):` *-- `FilingDAO(AuditMixin, Base):`
 `FilingDAO(AuditMixin, Base):` *-- `SubmissionDAO(AuditMixin, Base):`
+`FilingDAO(AuditMixin, Base):` *-- `CompletedFilingStepDAO(AuditMixin, Base):`
+`CompletedFilingStepDAO(AuditMixin, Base):` *-- `FilingStepDAO(Base):`
 ```
