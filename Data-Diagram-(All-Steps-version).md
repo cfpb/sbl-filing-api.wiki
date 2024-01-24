@@ -8,12 +8,13 @@ classDiagram
       step: Mapped[str] = mapped_column#40;primary_key=True#41;
    }
 
-    class `FilingStepStateDAO(AuditMixin, Base):`{
+    class `FilingStepStateDAO(Base):`{
       __tablename__ = "filing"
       filing: Mapped[str] = mapped_column#40;ForeignKey#40;"filing.id"#41;, primary_key=True#41;
       step: Mapped[str] = mapped_column#40;ForeignKey#40;"filing_step.step"#41;, primary_key=True#41;
-      user: Mapped[str]
+      user: Mapped[str] = mapped_column#40;nullable=True#41;
       completed: Mapped[bool] = mapped_column#40;server_default=False#41;
+      change_timestamp: Mapped[datetime] = mapped_column#40;nullable=True#41;
    }
 
     class `FilingDAO(AuditMixin, Base):`{
