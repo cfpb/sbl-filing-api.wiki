@@ -1,2 +1,2 @@
 # Filing Diagrams
-[[Data Diagram---Completed Steps]]
+- [[Data Diagram - Completed Steps]]
