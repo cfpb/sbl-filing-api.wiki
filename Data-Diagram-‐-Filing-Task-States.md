@@ -22,7 +22,7 @@ classDiagram
       __tablename__ = "filing"
       id: Mapped[int] = mapped_column#40;primary_key=True, autoincrement=True#41;
       lei: Mapped[str]
-      completed_tasks: Mapped[List[CompletedFilingTaskDAO]] = relationship#40;#41;
+      tasks: Mapped[List[FilingTaskStateDAO]] = relationship#40;#41;
       filing_period = Mapped[str] = mapped_column(ForeignKey#40;"filing_period.id"#41;#41;
       institution_snapshot_id = Mapped[str]
       contact_info: Mapped[str] = mapped_column(nullable=True)
