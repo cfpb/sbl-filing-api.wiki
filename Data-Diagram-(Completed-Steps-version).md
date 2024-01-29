@@ -9,7 +9,7 @@ classDiagram
    }
 
     class `CompletedFilingStepDAO(AuditMixin, Base):`{
-      __tablename__ = "filing"
+      __tablename__ = "completed_filing_step"
       filing: Mapped[str] = mapped_column#40;ForeignKey#40;"filing.id"#41;, primary_key=True#41;
       step: Mapped[str] = mapped_column#40;ForeignKey#40;"filing_step.step"#41;, primary_key=True#41;
       user: Mapped[str]
