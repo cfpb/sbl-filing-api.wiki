@@ -9,11 +9,13 @@ classDiagram
       order: Mapped[int]
    }
 
-    class `CompletedFilingTaskDAO(AuditMixin, Base):`{
-      __tablename__ = "completed_filing_task"
+    class `FilingTaskStateDAO(Base):`{
+      __tablename__ = "filing_task_state"
       filing: Mapped[str] = mapped_column#40;ForeignKey#40;"filing.id"#41;, primary_key=True#41;
       task: Mapped[str] = mapped_column#40;ForeignKey#40;"filing_task.name"#41;, primary_key=True#41;
-      user: Mapped[str]
+      user: Mapped[str] = mapped_column#40;nullable=True#41;
+      state: Mapped[enum] = mapped_column#40;server_default=TaskStateEnum.STARTED#41;
+      change_timestamp: Mapped[datetime] = mapped_column#40;server_default=datetime.now()#41;
    }
 
     class `FilingDAO(AuditMixin, Base):`{
