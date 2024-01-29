@@ -18,6 +18,12 @@ classDiagram
       change_timestamp: Mapped[datetime] = mapped_column#40;server_default=datetime.now()#41;
    }
 
+   class `FilingStateEnum:`{
+       NOT_STARTED,
+       IN_PROGRESS,
+       COMPLETED
+   }
+
     class `FilingDAO(AuditMixin, Base):`{
       __tablename__ = "filing"
       id: Mapped[int] = mapped_column#40;primary_key=True, autoincrement=True#41;
@@ -52,4 +58,5 @@ class `SubmissionDAO(AuditMixin, Base):`{
 `FilingDAO(AuditMixin, Base):` *-- `SubmissionDAO(AuditMixin, Base):`
 `FilingDAO(AuditMixin, Base):` *-- `FilingTaskStateDAO(Base):`
 `FilingTaskStateDAO(Base):` *-- `FilingTaskDAO(Base):`
+`FilingTaskStateDAO(Base):` *-- `FilingStateEnum:`
 ```
