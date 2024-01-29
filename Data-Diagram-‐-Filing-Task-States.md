@@ -50,6 +50,6 @@ class `SubmissionDAO(AuditMixin, Base):`{
 }
 `FilingPeriodDAO(AuditMixin, Base):` *-- `FilingDAO(AuditMixin, Base):`
 `FilingDAO(AuditMixin, Base):` *-- `SubmissionDAO(AuditMixin, Base):`
-`FilingDAO(AuditMixin, Base):` *-- `CompletedFilingTaskDAO(AuditMixin, Base):`
-`CompletedFilingTaskDAO(AuditMixin, Base):` *-- `FilingTaskDAO(Base):`
+`FilingDAO(AuditMixin, Base):` *-- `FilingTaskStateDAO(AuditMixin, Base):`
+`FilingTaskStateDAO(AuditMixin, Base):` *-- `FilingTaskDAO(Base):`
 ```
