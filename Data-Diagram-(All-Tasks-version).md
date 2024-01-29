@@ -4,7 +4,7 @@ title: Filing API Database Classes
 ---
 classDiagram
     class `FilingTaskDAO(Base):`{
-      __tablename__ = "filing_step"
+      __tablename__ = "filing_task"
       name: Mapped[str] = mapped_column#40;primary_key=True#41;
    }
 
