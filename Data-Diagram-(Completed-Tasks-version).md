@@ -6,6 +6,7 @@ classDiagram
     class `FilingTaskDAO(Base):`{
       __tablename__ = "filing_task"
       name: Mapped[str] = mapped_column#40;primary_key=True#41;
+      order: Mapped[int]
    }
 
     class `CompletedFilingTaskDAO(AuditMixin, Base):`{
