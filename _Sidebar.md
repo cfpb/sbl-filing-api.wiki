@@ -1,3 +1,3 @@
 # Filing Diagrams
-- [[Data Diagram (Completed Tasks version)]]
+- [[Data Diagram - Filing Task States]]
 - [[Data Diagram (All Tasks version)]]
