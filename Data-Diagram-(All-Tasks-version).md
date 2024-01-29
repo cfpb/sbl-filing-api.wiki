@@ -3,15 +3,15 @@
 title: Filing API Database Classes
 ---
 classDiagram
-    class `FilingStepDAO(Base):`{
+    class `FilingTaskDAO(Base):`{
       __tablename__ = "filing_step"
-      step: Mapped[str] = mapped_column#40;primary_key=True#41;
+      name: Mapped[str] = mapped_column#40;primary_key=True#41;
    }
 
-    class `FilingStepStateDAO(Base):`{
-      __tablename__ = "filing"
+    class `FilingTaskStateDAO(Base):`{
+      __tablename__ = "filing_task_state"
       filing: Mapped[str] = mapped_column#40;ForeignKey#40;"filing.id"#41;, primary_key=True#41;
-      step: Mapped[str] = mapped_column#40;ForeignKey#40;"filing_step.step"#41;, primary_key=True#41;
+      task: Mapped[str] = mapped_column#40;ForeignKey#40;"filing_task.name"#41;, primary_key=True#41;
       user: Mapped[str] = mapped_column#40;nullable=True#41;
       completed: Mapped[bool] = mapped_column#40;server_default=False#41;
       change_timestamp: Mapped[datetime] = mapped_column#40;nullable=True#41;
@@ -21,7 +21,7 @@ classDiagram
       __tablename__ = "filing"
       id: Mapped[int] = mapped_column#40;primary_key=True, autoincrement=True#41;
       lei: Mapped[str]
-      steps: Mapped[List[FilingStepStateDAO]] = relationship#40;#41;
+      tasks: Mapped[List[FilingTaskStateDAO]] = relationship#40;#41;
       filing_period = Mapped[str] = mapped_column(ForeignKey#40;"filing_period.id"#41;#41;
       institution_snapshot_id = Mapped[str]
       contact_info: Mapped[str] = mapped_column(nullable=True)
@@ -49,6 +49,6 @@ class `SubmissionDAO(AuditMixin, Base):`{
 }
 `FilingPeriodDAO(AuditMixin, Base):` *-- `FilingDAO(AuditMixin, Base):`
 `FilingDAO(AuditMixin, Base):` *-- `SubmissionDAO(AuditMixin, Base):`
-`FilingDAO(AuditMixin, Base):` *-- `FilingStepStateDAO(Base):`
-`FilingStepStateDAO(Base):` *-- `FilingStepDAO(Base):`
+`FilingDAO(AuditMixin, Base):` *-- `FilingTaskStateDAO(Base):`
+`FilingTaskStateDAO(Base):` *-- `FilingTaskDAO(Base):`
 ```
