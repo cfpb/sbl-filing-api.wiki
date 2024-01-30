@@ -15,7 +15,7 @@ classDiagram
       task: Mapped[str] = mapped_column#40;ForeignKey#40;"filing_task.name"#41;, primary_key=True#41;
       user: Mapped[str] = mapped_column#40;nullable=True#41;
       state: Mapped[enum] = mapped_column#40;server_default=TaskStateEnum.STARTED#41;
-      change_timestamp: Mapped[datetime] = mapped_column#40;server_default=datetime.now()#41;
+      change_timestamp: Mapped[datetime] = mapped_column#40;server_default=datetime.now#40;#41;#41;
    }
 
    class `FilingStateEnum:`{
