@@ -8,4 +8,4 @@
 - [[Validation JSON]]
 
 # Endpoints
-- [[Endpoint---Filing Periods]]
+- [[Endpoints---Filing Periods]]
