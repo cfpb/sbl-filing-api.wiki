@@ -1,0 +1,2 @@
+GET /v1/filing/{period_id} - Returns all filings for a period, based on the user token LEIs (see [[Filing JSON]] for response object)
+POST /v1/{lei}/filings/{id} - Post updates to filing object, expect body contains [[Filing JSON]] object.  Updates may be Filing Task state change, or Filing contact information.
