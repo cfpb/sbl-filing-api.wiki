@@ -1,0 +1,1 @@
+GET /v1/filing/periods (see [[Filing Periods JSON]])
