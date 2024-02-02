@@ -1,1 +1,1 @@
-* `GET /v1/filing/periods` - returns list of [[Filing Periods JSON]] objects
+* `GET /v1/filing/periods` - returns list of [[Filing Period JSON]] objects
