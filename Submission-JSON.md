@@ -1,0 +1,15 @@
+```
+[
+  {
+    "id": 1,
+    "submitter": "test@cfpb.gov",
+    "state": "VALIDATION_WITH_ERRORS",
+    "validation_ruleset_version": "v1",
+    "validation_json": {
+      "some": "json"
+    },
+    "filing": 1,
+    "confirmation_id": null
+  }
+]
+```
