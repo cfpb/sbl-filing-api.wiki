@@ -4,3 +4,5 @@
 * `GET /v1/filing/{lei}/filings/{filing_id}/submissions/{id}` - return specific [[Submission JSON]] object for passed in submission id
 * * See sequence https://github.com/cfpb/sbl-filing-api/issues/34#issuecomment-1901163301
 * `POST /v1/filing/{lei}/filings/{filing_id}/submissions` - Uploads a submission file.  This will generate and return a new [[Submission JSON]]
+* * See sequence https://github.com/cfpb/sbl-filing-api/issues/34#issuecomment-1901153313
+* * See sequence https://github.com/cfpb/sbl-filing-api/issues/34#issuecomment-1901156603
