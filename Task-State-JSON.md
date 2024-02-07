@@ -1,1 +1,5 @@
-{ state: [IN_PROGRESS|COMPLETED] }
+```
+{ 
+    state: [IN_PROGRESS|COMPLETED] 
+}
+```
