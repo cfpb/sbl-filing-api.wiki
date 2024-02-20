@@ -54,7 +54,7 @@ class `SubmissionDAO(AuditMixin, Base):`{
     validation_ruleset_version: Mapped[str]
     validation_json: Mapped[dict[str, Any]] = mapped_column#40;JSON, nullable=True#41;
     confirmation_id: Mapped[str] = mapped_column#40;nullable=True#41;
-    submission_time: Mapped[datetime] = mapped_column(server_default=func.now())
+    submission_time: Mapped[datetime] = mapped_column#40;server_default=func.now#40;#41;#41;
 }
 `FilingPeriodDAO(AuditMixin, Base):` *-- `FilingDAO(AuditMixin, Base):`
 `FilingDAO(AuditMixin, Base):` *-- `SubmissionDAO(AuditMixin, Base):`
