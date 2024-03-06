@@ -1,8 +1,8 @@
-* `GET /v1/filing/institutions/{lei}/filings/{period_name}/submissions` - returns all [[Submission JSON]] objects for the passed in filing id
-* `GET /v1/filing/institutions/{lei}/filings/{period_name}/submissions/latest` - returns the most current [[Submission JSON]] object for the passed in filing id
-* * See sequence https://github.com/cfpb/sbl-filing-api/issues/34#issuecomment-1901141972
+* `GET /v1/filing/institutions/{lei}/filings/{period_name}/submissions` - returns all [[Submission JSON]] objects for the passed in lei and period code
+* `GET /v1/filing/institutions/{lei}/filings/{period_name}/submissions/latest` - returns the most current [[Submission JSON]] object for the passed in lei and period code
+* * See sequence [[Sequences - Get Submission]]
 * `GET /v1/filing/institutions/{lei}/filings/{period_name}/submissions/{id}` - return specific [[Submission JSON]] object for passed in submission id
-* * See sequence https://github.com/cfpb/sbl-filing-api/issues/34#issuecomment-1901163301
+* * See sequence [[Sequences - Get Submission]]
 * `POST /v1/filing/institutions/{lei}/filings/{period_name}/submissions` - Uploads a submission file.  This will generate and return a new [[Submission JSON]]
-* * See sequence https://github.com/cfpb/sbl-filing-api/issues/34#issuecomment-1901153313
-* * See sequence https://github.com/cfpb/sbl-filing-api/issues/34#issuecomment-1901156603
+* * See sequence [[Sequences - Post Submission]]
+* * See sequence [[Sequences - Validate Submission]]
