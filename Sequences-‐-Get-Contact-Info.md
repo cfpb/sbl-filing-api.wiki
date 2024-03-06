@@ -1,6 +1,6 @@
 ```mermaid
 ---
-title: Submission Status 
+title: Get Contact Info
 ---
 sequenceDiagram
       frontend->>filing_api: GET /v1/filing/institutions{lei}/filings/{period_name}/contact_info
