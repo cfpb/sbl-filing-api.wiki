@@ -4,7 +4,7 @@
 title: Get Latest Submission
 ---
 sequenceDiagram
-        frontend->>filing_api: GET /v1/filing/{lei}/filings/{filing_id}/submissions/latest
+        frontend->>filing_api: GET /v1/filing/institutions/{lei}/filings/{period_name}/submissions/latest
         filing_api->>submission_repo: get_latest_submission(lei, filing_period)
         filing_api-->>frontend: return SubmissionDTO
 ```
@@ -15,7 +15,7 @@ sequenceDiagram
 title: Submission Status 
 ---
 sequenceDiagram
-      frontend->>filing_api: GET /v1/filing/{lei}/filings/{filing_id}/submissions/{id}
+      frontend->>filing_api: GET /v1/filing/institutions/{lei}/filings/{period_name}/submissions/{id}
       filing_api->>submission_repo: get_submission(id)
       filing_api-->>frontend: return SubmissionDTO
 ```
