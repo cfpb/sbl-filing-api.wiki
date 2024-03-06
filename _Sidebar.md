@@ -4,6 +4,7 @@
 # JSON Objects
 - [[Filing Period JSON]]
 - [[Filing JSON]]
+- [[Contact Info JSON]]
 - [[Submission JSON]]
 - [[Validation JSON]]
 
