@@ -1,4 +1,5 @@
 * `GET /v1/filing/institutions/{lei}/filings/{period_name}/submissions` - returns all [[Submission JSON]] objects for the passed in lei and period code
+  * Returns 204 NO_CONTENT if submission list is empty for LEI and period
 * `GET /v1/filing/institutions/{lei}/filings/{period_name}/submissions/latest` - returns the most current [[Submission JSON]] object for the passed in lei and period code
   * See sequence [[Sequences ‐ Get Submission]]
   * Returns 204 NO_CONTENT if no submission for LEI and period
