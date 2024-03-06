@@ -6,7 +6,7 @@ title: Get Latest Submission
 sequenceDiagram
         frontend->>filing_api: GET /v1/filing/{lei}/filings/{filing_id}/submissions/latest
         filing_api->>submission_repo: get_latest_submission(lei, filing_period)
-        filing_api-->frontend: return SubmissionDTO
+        filing_api-->>frontend: return SubmissionDTO
 ```
 
 **Get Submission**
