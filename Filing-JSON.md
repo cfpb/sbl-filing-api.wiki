@@ -4,6 +4,13 @@
   "lei": "123456ABCDEF",
   "filing_period": "2024",
   "institution_snapshot_id": "v1",
-  "contact_info": "test@cfpb.gov"
+  "contact_info": {
+      "id": 1,
+      "first_name": "John",
+      "last_name": "Doe",
+      "email": "test@cfpb.gov",
+      "phone": "+15555555555",
+      "address": "123 Main Ln, Washington DC, 20010-2005"
+   } 
 }
 ```
