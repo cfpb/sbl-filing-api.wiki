@@ -7,7 +7,7 @@ sequenceDiagram
     actor Authenticated User
     alt all Filing.tasks == COMPLETED
     Authenticated User->>frontend: Sign/Accept Filing
-    frontend->>filing_api: POST /v1/filing/{lei}/filings/{filing_id}/sign
+    frontend->>filing_api: POST /v1/filing/institutions/{lei}/filings/{period_name}/sign
     filing_api->>submission_repo: get_filing(id)
     submission_repo-->>filing_api: return FilingDAO
     filing_api->>user-fi-api: See "Verify Active LEI"
