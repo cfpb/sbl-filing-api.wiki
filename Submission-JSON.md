@@ -2,15 +2,17 @@
 [
   {
     "id": 1,
-    "submitter": "test@cfpb.gov",
+    "submitter": "631dbab3-4dcf-46bf-b283-55c18a3722e6",
     "state": "VALIDATION_WITH_ERRORS",
     "validation_ruleset_version": "v1",
-    "validation_json": {
-      "some": "json" #see https://github.com/cfpb/sbl-filing-api/wiki/Validation-JSON
-    },
+    "validation_json": [
+         {
+             "validation": "json" #see https://github.com/cfpb/sbl-filing-api/wiki/Validation-JSON
+         },
+    ]
     "filing": 1,
-    "confirmation_id": null,
-    "submission_time": datetime
+    "submission_time": "2024-04-01 12:12:12"
+    "filename": "some-file.csv"
   }
 ]
 ```
