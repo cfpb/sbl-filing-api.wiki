@@ -1,5 +1,5 @@
 # Filing Diagrams
-- [[Data-Diagram-‐-Filing-Task-States]]
+- [[Data-Diagram ‐ Filing-Task-States]]
 
 # JSON Objects
 - [[Filing Period JSON]]
