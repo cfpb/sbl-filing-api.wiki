@@ -9,6 +9,6 @@
     "hq_address_street_2":
     "hq_address_city": "Washington"
     "hq_address_state": "DC"
-    "hq_address_zip": "20010-2005"
+    "hq_address_zip": "20010"
 }
 ```
