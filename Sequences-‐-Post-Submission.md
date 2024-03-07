@@ -10,9 +10,8 @@ sequenceDiagram
     filing_api->>submission_repo: add_submission(lei, period, request.user.id, filename)
     filing_api-)submission_processor: upload_to_storage(submission_id)
     alt upload_to_storage successful
-        filing_api-->SubmissionDAO: state=VALIDATION_IN_PROGRESS
         filing_api-->>frontend: return SubmissionDTO
-        filing_api-)submission_processor: validate_submission(SubmissionDAO)
+        filing_api-)submission_processor: validate_submission(SubmissionDAO) (state=VALIDATION_IN_PROGRESS)
     else
         filing_api-->SubmissionDAO: state=UPLOAD_FAILED
         filing_api-->>frontend: SubmissionDTO
