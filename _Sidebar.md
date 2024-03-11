@@ -17,6 +17,7 @@
 # Sequences
 - [[Sequences ‐ Get Filing Periods]]
 - [[Sequences ‐ Get Filing]]
+- [[Sequences ‐ Create New Filing]]
 - [[Sequences ‐ Update Filing]]
 - [[Sequences ‐ Get Submission]]
 - [[Sequences ‐ Post Submission]]
