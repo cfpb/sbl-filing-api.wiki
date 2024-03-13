@@ -9,3 +9,4 @@
 * `POST /v1/filing/institutions/{lei}/filings/{period_name}/submissions` - Uploads a submission file.  This will generate and return a new [[Submission JSON]]
   * See sequence [[Sequences ‐ Post Submission]]
   * See sequence [[Sequences ‐ Validate Submission]]
+* `PUT /v1/filing/institutions/{lei}/filings/{period_name}/submissions/{id}/certify` - Signs a Submission.  This will return the updated [[Submission JSON]]
