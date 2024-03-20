@@ -1,3 +1,4 @@
+Validation JSON from the Client
 ```json
 [
   ...
@@ -60,3 +61,13 @@
     ...
 ]
 ```
+Validation JSON from Dataframe.to_json
+```
+{
+    "record_no": {"1":4,"2":5,"3":0,"4":1,...}
+    "field_value":{"1":"000TESTFIUIDDONOTUSEXBXVID13XTC1","2":"000TESTFIUIDDONOTUSEXBXVID13XTC1","3":"","4":"BXUIDXVID11XTC2",...},
+    "validation_severity":{"1":"error","2":"error","3":"error","4":"error",...},
+    "validation_id":{"1":"E3000","2":"E3000","3":"E0001","4":"E0001",...},
+    "validation_name":{"1":"uid.duplicates_in_dataset","2":"uid.duplicates_in_dataset","3":"uid.invalid_text_length","4":"uid.invalid_text_length",...},
+    "validation_desc":{"1":"Any 'unique identifier' may not be used in more than one record within a small business lending application register.","2":"Any 'unique identifier' may not be used in more than one record within a small business lending application register.","3":"'Unique identifier' must be at least 21 characters in length and at most 45 characters in length.","4":"'Unique identifier' must be at least 21 characters in length and at most 45 characters in length.",...},
+}
