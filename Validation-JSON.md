@@ -58,6 +58,29 @@ Validation JSON from the Client
             }
         ]
     },
+    {
+        "validation": {
+            "id": "E2009",
+            "name": "action_taken_date.date_value_conflict",
+            "description": "The date indicated by 'action taken date' must occur on or after 'application date'.",
+            "severity": "error"
+        },
+        "records": [
+            {
+                "record_no": 1,
+                "fields": [
+                    {
+                        "name": "action_taken_date",
+                        "value": "20011231"
+                    },
+                    {
+                        "name": "app_date",
+                        "value": "20241201"
+                    }
+                ]
+            }
+        ]
+    },
     ...
 ]
 ```
