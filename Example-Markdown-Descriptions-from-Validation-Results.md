@@ -258,7 +258,7 @@ And the following fields must **not** equal 999 (not applicable):
 * When 'MCA/sales-based: additional cost for merchant cash advances or other sales-based financing: NA flag' equals 900, 'MCA/sales-based: additional cost for merchant cash advances or other sales-based financing' must **not** be blank.
 
 ### E0620 Description
-'* Prepayment penalty could be imposed' must equal 1, 2, or 999.
+* Prepayment penalty could be imposed' must equal 1, 2, or 999.
 
 ### E0640 Description
 * 'Prepayment penalty exists' must equal 1, 2, or 999.
