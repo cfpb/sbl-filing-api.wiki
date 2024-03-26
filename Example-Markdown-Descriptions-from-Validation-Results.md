@@ -484,29 +484,33 @@ And the following fields must **not** equal 999 (not applicable):
 * 'Race of principal owner 2: free-form text field for American Indian or Alaska Native Enrolled or Principal Tribe' must **not** exceed 300 characters in length.
 
 ### E2061 Description
-* When 'race of principal owner 2' does **not** contain 971 (the applicant responded in the free-form text field for American Indian or Alaska Native Enrolled or Principal Tribe), 'race of principal owner 2: free-form text field for American Indian or Alaska Native Enrolled or Principal Tribe' must be blank.
-* When 'race of principal owner 2' contains 971, 'race of principal owner 2: free-form text field for American Indian or Alaska Native Enrolled or Principal Tribe' must **not** be blank.
+* When 'race of principal owner 2' does **not** contain 971 (the applicant responded in                         the free-form text field for American Indian or Alaska Native Enrolled or Principal Tribe),                         'race of principal owner 2: free-form text field for American Indian or Alaska Native Enrolled                         or Principal Tribe' must be blank.
+* When 'race of principal owner 2' contains 971, 'race of principal owner 2: free-form text field                         for American Indian or Alaska Native Enrolled or Principal Tribe' must **not** be blank.
+
 
 ### E1160 Description
 * 'Race of principal owner 2: free-form text field for other Asian' must **not** exceed 300 characters in length.
 
 ### E2081 Description
-* When 'race of principal owner 2' does **not** contain 972 (the applicant responded in the free-form text field for other Asian race), 'race of principal owner 2: free-form text field for other Asian' must be blank.
-* When 'race of principal owner 2' contains 972, 'race of principal owner 2: free-form text field for other Asian' must **not** be blank.
+* When 'race of principal owner 2' does **not** contain 972 (the applicant responded in the free-form text                         field for other Asian race), 'race of principal owner 2: free-form text field for other Asian' must be blank.
+* When 'race of principal owner 2' contains 972, 'race of principal owner 2: free-form text field for other                         Asian' must **not** be blank."
+
 
 ### E1180 Description
 * 'Race of principal owner 2: free-form text field for other Black or African American' must **not** exceed 300 characters in length.
 
 ### E2101 Description
-* When 'race of principal owner 2' does **not** contain 973 (the applicant responded in the free-form text field for other Black or African race), 'race of principal owner 2: free-form text field for other Black or African American' must be blank.
-* When 'race of principal owner 2' contains 973, 'race of principal owner 2: free-form text field for other Black or African American' must **not** be blank.
+* When 'race of principal owner 2' does **not** contain 973 (the applicant responded in the free-form text field                         for other Black or African race), 'race of principal owner 2: free-form text field for other Black or African                         American' must be blank.
+* When 'race of principal owner 2' contains 973, 'race of principal owner 2: free-form text field for other                         Black or African American' must **not** be blank.
+
 
 ### E1200 Description
 * 'Race of principal owner 2: free-form text field for other Pacific Islander race' must **not** exceed 300 characters in length.
 
 ### E2121 Description
-* When 'race of principal owner 2' does **not** contain 974 (the applicant responded in the free-form text field for other Pacific Islander race), 'race of principal owner 2: free-form text field for other Pacific Islander race' must be blank.
-* When 'race of principal owner 2' contains 974, 'Race of Principal Owner 2: Free-form Text Field for Other Pacific Islander race' must **not** be blank.
+* When 'race of principal owner 2' does **not** contain 974 (the applicant responded in the                         free-form text field for other Pacific Islander race), 'race of principal owner 2: free-form                         text field for other Pacific Islander race' must be blank.
+* When 'race of principal owner 2' contains 974, 'Race of Principal Owner 2: Free-form Text                         Field for Other Pacific Islander race' must **not** be blank.
+
 
 ### E1220 Description
 * When present, 'sex/gender of principal owner 2: NP flag' must equal 1, 966, or 988.
@@ -515,8 +519,9 @@ And the following fields must **not** equal 999 (not applicable):
 * 'Sex/gender of principal owner 2: free-form text field for self-identified sex/gender' must **not** exceed 300 characters in length.
 
 ### E2141 Description
-* When 'sex/gender of principal owner 2: NP flag' does **not** equal 1 (the applicant responded in the free-form text field), 'sex/gender of principal owner 2: free-form text field for self-identified sex/gender' must be blank.
-* When 'sex/gender of principal owner 2: NP flag' equals 1, 'sex/gender of principal owner 2: free-form text field for self-identified sex/gender' must **not** be blank.
+* When 'sex/gender of principal owner 2: NP flag' does **not** equal 1 (the applicant responded in the                         free-form text field), 'sex/gender of principal owner 2: free-form text field for self-identified sex/gender'                         must be blank.
+* When 'sex/gender of principal owner 2: NP flag' equals 1, 'sex/gender of principal owner 2: free-form text                         field for self-identified sex/gender' must **not** be blank.
+
 
 ### E1260 Description
 * When present, each value in 'ethnicity of principal owner 3' (separated by semicolons) must equal 1, 11, 12, 13, 14, 2, 966, 977, or 988.
@@ -531,8 +536,9 @@ And the following fields must **not** equal 999 (not applicable):
 * 'Ethnicity of principal owner 3: free-form text field for other Hispanic or Latino' must **not** exceed 300 characters in length.
 
 ### E2042 Description
-* When 'ethnicity of principal owner 3' does not contain 977 (the applicant responded in the free-form text field), 'ethnicity of principal owner 3: free-form text field for other Hispanic or Latino' must be blank.
-* When 'ethnicity of principal owner 3' contains 977, 'ethnicity of principal owner 3: free-form text field for other Hispanic or Latino' must **not** be blank.
+* When 'ethnicity of principal owner 3' does not contain 977 (the applicant responded in the                         free-form text field), 'ethnicity of principal owner 3: free-form text field for other Hispanic                         or Latino' must be blank.
+* When 'ethnicity of principal owner 3' contains 977, 'ethnicity of principal owner 3: free-form                         text field for other Hispanic or Latino' must **not** be blank.
+
 
 ### E1300 Description
 * When present, each value in 'race of principal owner 3' (separated by semicolons) must equal 1, 2, 21, 22, 23, 24, 25, 26, 27, 3, 31, 32, 33, 34, 35, 36, 37, 4, 41, 42, 43, 44, 5, 966, 971, 972, 973, 974, or 988.
@@ -547,29 +553,33 @@ And the following fields must **not** equal 999 (not applicable):
 * 'Race of principal owner 3: free-form text field for American Indian or Alaska Native Enrolled or Principal Tribe' must **not** exceed 300 characters in length.
 
 ### E2062 Description
-* When 'race of principal owner 3' does **not** contain 971 (the applicant responded in the free-form text field for American Indian or Alaska Native Enrolled or Principal Tribe), 'race of principal owner 3: free-form text field for American Indian or Alaska Native Enrolled or Principal Tribe' must be blank.
-* When 'race of principal owner 3' contains 971, 'race of principal owner 3: free-form text field for American Indian or Alaska Native Enrolled or Principal Tribe' must **not** be blank.
+* When 'race of principal owner 3' does **not** contain 971 (the applicant responded in                         the free-form text field for American Indian or Alaska Native Enrolled or Principal Tribe),                         'race of principal owner 3: free-form text field for American Indian or Alaska Native                         Enrolled or Principal Tribe' must be blank.
+* When 'race of principal owner 3' contains 971, 'race of principal owner 3: free-form text                         field for American Indian or Alaska Native Enrolled or Principal Tribe' must **not** be blank."
+
 
 ### E1340 Description
 * 'Race of principal owner 3: free-form text field for other Asian' must **not** exceed 300 characters in length.
 
 ### E2082 Description
-* When 'race of principal owner 3' does **not** contain 972 (the applicant responded in the free-form text field for other Asian race), 'race of principal owner 3: free-form text field for other Asian' must be blank.
-* When 'race of principal owner 3' contains 972, 'race of principal owner 3: free-form text field for other Asian' must **not** be blank.
+* When 'race of principal owner 3' does **not** contain 972 (the applicant responded in the                         free-form text field for other Asian race), 'race of principal owner 3: free-form text field                         for other Asian' must be blank.
+* When 'race of principal owner 3' contains 972, 'race of principal owner 3: free-form text                         field for other Asian' must **not** be blank.
+
 
 ### E1360 Description
 * 'Race of principal owner 3: free-form text field for other Black or African American' must **not** exceed 300 characters in length.
 
 ### E2102 Description
-* When 'race of principal owner 3' does **not** contain 973 (the applicant responded in the free-form text field for other Black or African race), 'race of principal owner 3: free-form text field for other Black or African American' must be blank.
-* When 'race of principal owner 3' contains 973, 'race of principal owner 3: free-form text field for other Black or African American' must **not** be blank.
+* When 'race of principal owner 3' does **not** contain 973 (the applicant responded in                         the free-form text field for other Black or African race), 'race of principal owner 3:                         free-form text field for other Black or African American' must be blank.
+* When 'race of principal owner 3' contains 973, 'race of principal owner 3: free-form text                         field for other Black or African American' must **not** be blank.
+
 
 ### E1380 Description
 * 'Race of principal owner 3: free-form text field for other Pacific Islander race' must **not** exceed 300 characters in length.
 
 ### E2122 Description
-* When 'race of principal owner 3' does **not** contain 974 (the applicant responded in the free-form text field for other Pacific Islander race), 'race of principal owner 3: free-form text field for other Pacific Islander race' must be blank.
-* When 'race of principal owner 3' contains 974, 'Race of Principal Owner 3: Free-form Text Field for Other Pacific Islander race' must **not** be blank.
+* When 'race of principal owner 3' does **not** contain 974 (the applicant responded in                         the free-form text field for other Pacific Islander race), 'race of principal owner 3:                         free-form text field for other Pacific Islander race' must be blank.
+* When 'race of principal owner 3' contains 974, 'Race of Principal Owner 3: Free-form Text                         Field for Other Pacific Islander race' must **not** be blank.
+
 
 ### E1400 Description
 * When present, 'sex/gender of principal owner 3: NP flag' must equal 1, 966, or 988.
@@ -578,8 +588,9 @@ And the following fields must **not** equal 999 (not applicable):
 * 'Sex/gender of principal owner 3: free-form text field for self-identified sex/gender' must **not** exceed 300 characters in length.
 
 ### E2142 Description
-* When 'sex/gender of principal owner 3: NP flag' does **not** equal 1 (the applicant responded in the free-form text field), 'sex/gender of principal owner 3: free-form text field for self-identified sex/gender' must be blank.
-* When 'sex/gender of principal owner 3: NP flag' equals 1, 'sex/gender of principal owner 3: free-form text field for self-identified sex/gender' must **not** be blank.
+* When 'sex/gender of principal owner 3: NP flag' does **not** equal 1                         (the applicant responded in the free-form text field), 'sex/gender of principal                         owner 3: free-form text field for self-identified sex/gender' must be blank.
+* When 'sex/gender of principal owner 3: NP flag' equals 1, 'sex/gender of principal                         owner 3: free-form text field for self-identified sex/gender' must **not** be blank.
+
 
 ### E1440 Description
 * When present, each value in 'ethnicity of principal owner 4' (separated by semicolons) must equal 1, 11, 12, 13, 14, 2, 966, 977, or 988.
@@ -594,8 +605,9 @@ And the following fields must **not** equal 999 (not applicable):
 * 'Ethnicity of principal owner 4: free-form text field for other Hispanic or Latino' must **not** exceed 300 characters in length.
 
 ### E2043 Description
-* When 'ethnicity of principal owner 4' does **not** contain 977 (the applicant responded in the free-form text field), 'ethnicity of principal owner 4: free-form text field for other Hispanic or Latino' must be blank.
-* When 'ethnicity of principal owner 4' contains 977, 'ethnicity of principal owner 4: free-form text field for other Hispanic or Latino' must **not** be blank.
+* When 'ethnicity of principal owner 4' does **not** contain 977 (the applicant responded in the                         free-form text field), 'ethnicity of principal owner 4: free-form text field for other Hispanic                         or Latino' must be blank.
+* When 'ethnicity of principal owner 4' contains 977, 'ethnicity of principal owner 4: free-form                         text field for other Hispanic or Latino' must **not** be blank.
+
 
 ### E1480 Description
 * When present, each value in 'race of principal owner 4' (separated by semicolons) must equal 1, 2, 21, 22, 23, 24, 25, 26, 27, 3, 31, 32, 33, 34, 35, 36, 37, 4, 41, 42, 43, 44, 5, 966, 971, 972, 973, 974, or 988.
@@ -610,29 +622,33 @@ And the following fields must **not** equal 999 (not applicable):
 * 'Race of principal owner 4: free-form text field for American Indian or Alaska Native Enrolled or Principal Tribe' must **not** exceed 300 characters in length.
 
 ### E2063 Description
-* When 'race of principal owner 4' does **not** contain 971 (the applicant responded in the free-form text field for American Indian or Alaska Native Enrolled or Principal Tribe), 'race of principal owner 4: free-form text field for American Indian or Alaska Native Enrolled or Principal Tribe' must be blank.
-* When 'race of principal owner 4' contains 971, 'race of principal owner 4: free-form text field for American Indian or Alaska Native Enrolled or Principal Tribe' must **not** be blank.
+* When 'race of principal owner 4' does **not** contain 971 (the applicant responded in                         the free-form text field for American Indian or Alaska Native Enrolled or Principal Tribe),                         'race of principal owner 4: free-form text field for American Indian or Alaska Native Enrolled                         or Principal Tribe' must be blank.
+* When 'race of principal owner 4' contains 971, 'race of principal owner 4: free-form text field                         for American Indian or Alaska Native Enrolled or Principal Tribe' must **not** be blank."
+
 
 ### E1520 Description
 * 'Race of principal owner 4: free-form text field for other Asian' must **not** exceed 300 characters in length.
 
 ### E2083 Description
-* When 'race of principal owner 4' does **not** contain 972 (the applicant responded in the free-form text field for other Asian race), 'race of principal owner 4: free-form text field for other Asian' must be blank.
-* When 'race of principal owner 4' contains 972, 'race of principal owner 4: free-form text field for other Asian' must **not** be blank.
+* When 'race of principal owner 4' does **not** contain 972 (the applicant                         responded in the free-form text field for other Asian race), 'race of principal                         owner 4: free-form text field for other Asian' must be blank.
+* When 'race of principal owner 4' contains 972, 'race of principal owner 4:                         free-form text field for other Asian' must **not** be blank.
+
 
 ### E1540 Description
 * 'Race of principal owner 4: free-form text field for other Black or African American' must **not** exceed 300 characters in length.
 
 ### E2103 Description
-* When 'race of principal owner 4' does **not** contain 973 (the applicant responded in the free-form text field for other Black or African race), 'race of principal owner 4: free-form text field for other Black or African American' must be blank.
-* When 'race of principal owner 4' contains 973, 'race of principal owner 4: free-form text field for other Black or African American' must **not** be blank.
+* When 'race of principal owner 4' does **not** contain 973 (the applicant                         responded in the free-form text field for other Black or African race),                         'race of principal owner 4: free-form text field for other Black or African                         American' must be blank.
+* When 'race of principal owner 4' contains 973, 'race of principal owner 4:                         free-form text field for other Black or African American' must **not** be blank.
+
 
 ### E1560 Description
 * 'Race of principal owner 4: free-form text field for other Pacific Islander race' must **not** exceed 300 characters in length.
 
 ### E2123 Description
-* When 'race of principal owner 4' does **not** contain 974 (the applicant responded in the free-form text field for other Pacific Islander race), 'race of principal owner 4: free-form text field for other Pacific Islander race' must be blank.
-* When 'race of principal owner 4' contains 974, 'Race of Principal Owner 4: Free-form Text Field for Other Pacific Islander race' must **not** be blank.
+* When 'race of principal owner 4' does **not** contain 974 (the applicant                         responded in the free-form text field for other Pacific Islander race),                         'race of principal owner 4: free-form text field for other Pacific Islander                         race' must be blank.
+* When 'race of principal owner 4' contains 974, 'Race of Principal Owner 4:                         Free-form Text Field for Other Pacific Islander race' must **not** be blank.
+
 
 ### E1580 Description
 * When present, 'sex/gender of principal owner 4: NP flag' must equal 1, 966, or 988.
@@ -641,6 +657,7 @@ And the following fields must **not** equal 999 (not applicable):
 * 'Sex/gender of principal owner 4: free-form text field for self-identified sex/gender' must **not** exceed 300 characters in length.
 
 ### E2143 Description
-* When 'sex/gender of principal owner 4: NP flag' does **not** equal 1 (the applicant responded in the free-form text field), 'sex/gender of principal owner 4: free-form text field for self-identified sex/gender' must be blank.
-* When 'sex/gender of principal owner 4: NP flag' equals 1, 'sex/gender of principal owner 4: free-form text field for self-identified sex/gender' must **not** be blank.
+* When 'sex/gender of principal owner 4: NP flag' does **not** equal 1                         (the applicant responded in the free-form text field), 'sex/gender of                         principal owner 4: free-form text field for self-identified sex/gender'                         must be blank.
+* When 'sex/gender of principal owner 4: NP flag' equals 1, 'sex/gender                         of principal owner 4: free-form text field for self-identified sex/gender' must **not** be blank.
+
 
