@@ -47,7 +47,7 @@
 
 ### E2001 Description
 * When 'type of guarantee' does **not** contain 977 (other), 'free-form text field for other guarantee' must be blank.
-* When 'type of guarantee' contains 977, 'free-form text field for other guarantee' must **not** be blank."
+* When 'type of guarantee' contains 977, 'free-form text field for other guarantee' must **not** be blank.
 
 
 ### W2002 Description
@@ -65,7 +65,7 @@
 * When present, 'loan term' must be a whole number.
 
 ### E2004 Description
-"* When 'loan term: NA/NP flag' does **not** equal 900 (applicable and reported), 'loan term' must be blank.
+* When 'loan term: NA/NP flag' does **not** equal 900 (applicable and reported), 'loan term' must be blank.
 * When 'loan term: NA/NP flag' equals 900, 'loan term' must **not** be blank.
 
 
@@ -92,7 +92,7 @@
 
 ### E2005 Description
 * When 'credit purpose' does **not** contain 977 (other), 'free-form text field for other credit purpose' must be blank.
-* When 'credit purpose' contains 977 (other), 'free-form text field for other credit purpose' must **not** be blank."
+* When 'credit purpose' contains 977 (other), 'free-form text field for other credit purpose' must **not** be blank.
 
 
 ### W2006 Description
@@ -382,7 +382,7 @@ And the following fields must **not** equal 999 (not applicable):
 
 ### E2028 Description
 * When 'number of principal owners: NP flag' does **not** equal 900 (reported), 'number of principal owners' must be blank.
-* When 'number of principal owners: NP flag' equals 900, 'number of principal owners' must **not** be blank."
+* When 'number of principal owners: NP flag' equals 900, 'number of principal owners' must **not** be blank.
 
 
 ### E0900 Description
@@ -440,7 +440,7 @@ And the following fields must **not** equal 999 (not applicable):
 
 ### E2120 Description
 * When 'race of principal owner 1' does **not** contain 974 (the applicant responded in the free-form text field                         for other Pacific Islander race), 'race of principal owner 1: free-form text field for other Pacific Islander                         race' must be blank.
-* When 'race of principal owner 1' contains 974, 'Race of Principal Owner 1: Free-form Text Field for Other                         Pacific Islander race' must **not** be blank."
+* When 'race of principal owner 1' contains 974, 'Race of Principal Owner 1: Free-form Text Field for Other                         Pacific Islander race' must **not** be blank.
 
 
 ### E1040 Description
@@ -493,7 +493,7 @@ And the following fields must **not** equal 999 (not applicable):
 
 ### E2081 Description
 * When 'race of principal owner 2' does **not** contain 972 (the applicant responded in the free-form text                         field for other Asian race), 'race of principal owner 2: free-form text field for other Asian' must be blank.
-* When 'race of principal owner 2' contains 972, 'race of principal owner 2: free-form text field for other                         Asian' must **not** be blank."
+* When 'race of principal owner 2' contains 972, 'race of principal owner 2: free-form text field for other                         Asian' must **not** be blank.
 
 
 ### E1180 Description
@@ -554,7 +554,7 @@ And the following fields must **not** equal 999 (not applicable):
 
 ### E2062 Description
 * When 'race of principal owner 3' does **not** contain 971 (the applicant responded in                         the free-form text field for American Indian or Alaska Native Enrolled or Principal Tribe),                         'race of principal owner 3: free-form text field for American Indian or Alaska Native                         Enrolled or Principal Tribe' must be blank.
-* When 'race of principal owner 3' contains 971, 'race of principal owner 3: free-form text                         field for American Indian or Alaska Native Enrolled or Principal Tribe' must **not** be blank."
+* When 'race of principal owner 3' contains 971, 'race of principal owner 3: free-form text                         field for American Indian or Alaska Native Enrolled or Principal Tribe' must **not** be blank.
 
 
 ### E1340 Description
@@ -623,7 +623,7 @@ And the following fields must **not** equal 999 (not applicable):
 
 ### E2063 Description
 * When 'race of principal owner 4' does **not** contain 971 (the applicant responded in                         the free-form text field for American Indian or Alaska Native Enrolled or Principal Tribe),                         'race of principal owner 4: free-form text field for American Indian or Alaska Native Enrolled                         or Principal Tribe' must be blank.
-* When 'race of principal owner 4' contains 971, 'race of principal owner 4: free-form text field                         for American Indian or Alaska Native Enrolled or Principal Tribe' must **not** be blank."
+* When 'race of principal owner 4' contains 971, 'race of principal owner 4: free-form text field                         for American Indian or Alaska Native Enrolled or Principal Tribe' must **not** be blank.
 
 
 ### E1520 Description
