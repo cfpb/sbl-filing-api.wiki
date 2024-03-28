@@ -301,12 +301,12 @@ interest rate), 'adjustable rate transaction: margin' must be blank.
 
 
 ### W0441 Description
-"* When present, 'adjustable rate transaction: margin' should generally be greater than 0.1."
+* When present, 'adjustable rate transaction: margin' should generally be greater than 0.1.
 
 
 ### E0460 Description
-"* 'Adjustable rate transaction: index name' must equal "
-"1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 977, or 999."
+* 'Adjustable rate transaction: index name' must equal 
+1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 977, or 999.
 
 
 ### E2019 Description
@@ -318,7 +318,7 @@ adjustable interest rate), 'adjustable rate transaction: index name' must equal 
 
 
 ### E0480 Description
-"* 'Adjustable rate transaction: index name: other' must **not** exceed 300 characters in length."
+* 'Adjustable rate transaction: index name: other' must **not** exceed 300 characters in length.
 
 
 ### E2020 Description
@@ -990,3 +990,5 @@ must be blank.
 * When 'sex/gender of principal owner 4: NP flag' equals 1, 'sex/gender 
 of principal owner 4: free-form text field for self-identified sex/gender' 
 must **not** be blank.
+
+
