@@ -1,5 +1,5 @@
 ```json
-[
+
   {
     "id": 1,
     "submitter": "631dbab3-4dcf-46bf-b283-55c18a3722e6",
@@ -15,5 +15,5 @@
     "filename": "some-file.csv",
     "accepter": "631dbab3-4dcf-46bf-b283-55c18a3722e6"
   }
-]
+
 ```
