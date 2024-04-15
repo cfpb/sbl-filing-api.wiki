@@ -19,13 +19,21 @@
       "hq_address_zip": "20010"
    }
    "confirmation_id": "123456ABCDEF-5-2024-04-01-2024",
-   "signatures": [
-       {
+   "creator": {
           "id": 1,
           "user_id": "ABCD-EFGH-1234-5678",
           "user_name": "Test User",
           "user_email": "testuser@somedomain.com",
           "timestamp": "2024-04-10T00:00:00",
+          "action_type": "CREATE_FILING"
+   },
+   "signatures": [
+       {
+          "id": 4,
+          "user_id": "ABCD-EFGH-1234-5678",
+          "user_name": "Test User",
+          "user_email": "testuser@somedomain.com",
+          "timestamp": "2024-04-10T11:00:00",
           "action_type": "SIGN"
        }
    ]
