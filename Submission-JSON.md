@@ -3,7 +3,7 @@
     "id": 14,
     "state": "SUBMISSION_ACCEPTED",
     "validation_ruleset_version": "0.1.0",
-    "validation_json": [
+    "validation_results": [
         {
             #If there are Syntax Errors, there will NOT be any logical errors/warnings
             #If there are Logical Errors/Warnings, there will NOT be any syntax errors
