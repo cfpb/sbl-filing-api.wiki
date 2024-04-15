@@ -8,7 +8,7 @@
             #If there are Syntax Errors, there will NOT be any logical errors/warnings
             #If there are Logical Errors/Warnings, there will NOT be any syntax errors
             "register_errors": {
-                "count": 1,
+                "count": 2,
                 "details": [
                     {
                         "validation": {
