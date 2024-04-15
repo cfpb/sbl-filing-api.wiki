@@ -1,109 +1,149 @@
 ```json
 {
-  "id": 14,
-  "state": "SUBMISSION_ACCEPTED",
-  "validation_ruleset_version": "0.1.0",
-  "validation_json": [
-    {
-      "validation": {
-        "id": "W0003",
-        "name": "uid.invalid_uid_lei",
-        "description": "* The first 20 characters of the 'unique identifier' should\nmatch the Legal Entity Identifier (LEI) for the financial institution.\n",
-        "severity": "Warning"
-      },
-      "records": [
+    "id": 14,
+    "state": "SUBMISSION_ACCEPTED",
+    "validation_ruleset_version": "0.1.0",
+    "validation_json": [
         {
-          "record_no": 1,
-          "uid": "000TESTFIUIDDONOTUSEXGXVID11XTC1",
-          "fields": [
-            {
-              "name": "uid",
-              "value": "000TESTFIUIDDONOTUSEXGXVID11XTC1"
+            "syntax_errors": {
+                "count": 2,
+                "details": [
+                    {
+                        "validation": {
+                            "id": "E0080",
+                            "name": "ct_credit_product.invalid_enum_value",
+                            "description": "* 'Credit product' must equal 1, 2, 3, 4, 5, 6, 7, 8, 977, or 988.",
+                            "severity": "Error"
+                        },
+                        "records": [
+                            {
+                                "record_no": 14,
+                                "uid": "000TESTFIUIDDONOTUSEXBXVID51XTC1",
+                                "fields": [
+                                    {
+                                        "name": "ct_credit_product",
+                                        "value": ""
+                                    }
+                                ]
+                            },
+                            {
+                                "record_no": 15,
+                                "uid": "000TESTFIUIDDONOTUSEXBXVID51XTC2",
+                                "fields": [
+                                    {
+                                        "name": "ct_credit_product",
+                                        "value": "9001"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "validation": {
+                            "id": "E0120",
+                            "name": "ct_guarantee.invalid_enum_value",
+                            "description": "* Each value in 'type of guarantee' (separated by semicolons) \nmust equal 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 977, or 999.\n",
+                            "severity": "Error"
+                        },
+                        "records": [
+                            {
+                                "record_no": 19,
+                                "uid": "000TESTFIUIDDONOTUSEXBXVID71XTC1",
+                                "fields": [
+                                    {
+                                        "name": "ct_guarantee",
+                                        "value": "9001"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            "logical_errors": {
+                "count": 1,
+                "details": [
+                    {
+                        "validation": {
+                            "id": "E2007",
+                            "name": "amount_applied_for.conditional_field_conflict",
+                            "description": "* When 'amount applied for: NA/NP flag' does **not** equal \n900 (applicable and reported), 'amount applied for' must be blank.\n* When 'amount applied for: NA/NP flag' equals 900, \n'amount applied for' must **not** be blank.\n",
+                            "severity": "Error",
+                            "type": "multi-field"
+                        },
+                        "records": [
+                            {
+                                "record_no": 8,
+                                "uid": "123456789TESTBANK12300026",
+                                "fields": [
+                                    {
+                                        "name": "amount_applied_for",
+                                        "value": ""
+                                    },
+                                    {
+                                        "name": "amount_applied_for_flag",
+                                        "value": "900"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            "logical_warnings": {
+                "count": 2,
+                "details": [
+                    {
+                        "validation": {
+                            "id": "W0003",
+                            "name": "uid.invalid_uid_lei",
+                            "description": "* The first 20 characters of the 'unique identifier' should\nmatch the Legal Entity Identifier (LEI) for the financial institution.\n",
+                            "severity": "Warning",
+                            "type": "single-field"
+                        },
+                        "records": [
+                            {
+                                "record_no": 1,
+                                "uid": "000TESTFIUIDDONOTUSEXGXVID11XTC1",
+                                "fields": [
+                                    {
+                                        "name": "uid",
+                                        "value": "000TESTFIUIDDONOTUSEXGXVID11XTC1"
+                                    }
+                                ]
+                            },
+                            {
+                                "record_no": 2,
+                                "uid": "000TESTFIUIDDONOTUSEXGXVID12XTC1",
+                                "fields": [
+                                    {
+                                        "name": "uid",
+                                        "value": "000TESTFIUIDDONOTUSEXGXVID12XTC1"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
             }
-          ]
-        },
-        {
-          "record_no": 2,
-          "uid": "000TESTFIUIDDONOTUSEXGXVID12XTC1",
-          "fields": [
-            {
-              "name": "uid",
-              "value": "000TESTFIUIDDONOTUSEXGXVID12XTC1"
-            }
-          ]
-        },
-        {
-          "record_no": 3,
-          "uid": "000TESTFIUIDDONOTUSEXGXVID13XTC1",
-          "fields": [
-            {
-              "name": "uid",
-              "value": "000TESTFIUIDDONOTUSEXGXVID13XTC1"
-            }
-          ]
-        },
-        {
-          "record_no": 4,
-          "uid": "000TESTFIUIDDONOTUSEXGXVID14XTC1",
-          "fields": [
-            {
-              "name": "uid",
-              "value": "000TESTFIUIDDONOTUSEXGXVID14XTC1"
-            }
-          ]
-        },
-        {
-          "record_no": 5,
-          "uid": "000TESTFIUIDDONOTUSEXGXVID21XTC1",
-          "fields": [
-            {
-              "name": "uid",
-              "value": "000TESTFIUIDDONOTUSEXGXVID21XTC1"
-            }
-          ]
-        },
-        {
-          "record_no": 6,
-          "uid": "000TESTFIUIDDONOTUSEXGXVID31XTC1",
-          "fields": [
-            {
-              "name": "uid",
-              "value": "000TESTFIUIDDONOTUSEXGXVID31XTC1"
-            }
-          ]
-        },
-        {
-          "record_no": 7,
-          "uid": "000TESTFIUIDDONOTUSEXGXVID31XTC2",
-          "fields": [
-            {
-              "name": "uid",
-              "value": "000TESTFIUIDDONOTUSEXGXVID31XTC2"
-            }
-          ]
         }
-      ]
+    ],
+    "filename": "sbl-validations-pass_small.csv",
+    "submitter": {
+        "id": 2,
+        "user_id": "ABCD-EFGH-1234-5678",
+        "user_name": "Test User",
+        "user_email": "testuser@somedomain.com",
+        "timestamp": "2024-04-10T05:00:00",
+        "action_type": "SUBMIT"
+    },
+    "accepter": {
+        "id": 3,
+        "user_id": "ABCD-EFGH-1234-5678",
+        "user_name": "Test User",
+        "user_email": "testuser@somedomain.com",
+        "timestamp": "2024-04-10T10:00:00",
+        "action_type": "ACCEPT"
     }
-  ],
-  "filename": "sbl-validations-pass_small.csv",
-  "submitter": {
-          "id": 2,
-          "user_id": "ABCD-EFGH-1234-5678",
-          "user_name": "Test User",
-          "user_email": "testuser@somedomain.com",
-          "timestamp": "2024-04-10T05:00:00",
-          "action_type": "SUBMIT"
-  },
-  "accepter": {
-       {
-          "id": 3,
-          "user_id": "ABCD-EFGH-1234-5678",
-          "user_name": "Test User",
-          "user_email": "testuser@somedomain.com",
-          "timestamp": "2024-04-10T10:00:00",
-          "action_type": "ACCEPT"
-       }
-  }
 }
-
 ```
