@@ -12,7 +12,7 @@
       "phone": "+15555555555",
       "hq_address_street_1": "123 Main Ln",
       "hq_address_street_2": "", #will not be present if empty
-      "hq_address_street_4": "", #will not be present if empty
+      "hq_address_street_3": "", #will not be present if empty
       "hq_address_street_4": "", #will not be present if empty
       "hq_address_city": "Washington",
       "hq_address_state": "DC",
