@@ -8,14 +8,15 @@
             #If there are Syntax Errors, there will NOT be any logical errors/warnings
             #If there are Logical Errors/Warnings, there will NOT be any syntax errors
             "syntax_errors": {
-                "count": 2,
+                "count": 3,
                 "details": [
                     {
                         "validation": {
                             "id": "E0080",
                             "name": "ct_credit_product.invalid_enum_value",
                             "description": "* 'Credit product' must equal 1, 2, 3, 4, 5, 6, 7, 8, 977, or 988.",
-                            "severity": "Error"
+                            "severity": "Error",
+                            "type": "single-field"
                         },
                         "records": [
                             {
@@ -45,7 +46,8 @@
                             "id": "E0120",
                             "name": "ct_guarantee.invalid_enum_value",
                             "description": "* Each value in 'type of guarantee' (separated by semicolons) \nmust equal 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 977, or 999.\n",
-                            "severity": "Error"
+                            "severity": "Error",
+                            "type": "single-field"
                         },
                         "records": [
                             {
