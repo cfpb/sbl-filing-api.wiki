@@ -15,7 +15,8 @@
                             "id": "E3000",
                             "name": "uid.duplicates_in_dataset",
                             "description": "* Any 'unique identifier' may **not** be used in more than one \nrecord within a small business lending application register.\n",
-                            "severity": "Error"
+                            "severity": "Error",
+                            "type": "single-field"
                         },
                         "records": [
                             {
