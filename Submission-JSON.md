@@ -5,6 +5,8 @@
     "validation_ruleset_version": "0.1.0",
     "validation_json": [
         {
+            #If there are Syntax Errors, there will NOT be any logical errors/warnings
+            #If there are Logical Errors/Warnings, there will NOT be any syntax errors
             "syntax_errors": {
                 "count": 2,
                 "details": [
