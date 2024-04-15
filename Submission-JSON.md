@@ -85,15 +85,24 @@
       ]
     }
   ],
-  "submission_time": "2024-04-08T18:20:35.049388",
   "filename": "sbl-validations-pass_small.csv",
-  "submitter": null,
+  "submitter": {
+          "id": 2,
+          "user_id": "ABCD-EFGH-1234-5678",
+          "user_name": "Test User",
+          "user_email": "testuser@somedomain.com",
+          "timestamp": "2024-04-10T05:00:00",
+          "action_type": "SUBMIT"
+  },
   "accepter": {
-    "id": 1,
-    "accepter": "631dbab3-4dcf-46bf-b283-55c18a3722e6",
-    "accepter_name": "",
-    "accepter_email": "admin1@local.host",
-    "acception_time": "2024-04-08T18:27:59.254802"
+       {
+          "id": 3,
+          "user_id": "ABCD-EFGH-1234-5678",
+          "user_name": "Test User",
+          "user_email": "testuser@somedomain.com",
+          "timestamp": "2024-04-10T10:00:00",
+          "action_type": "ACCEPT"
+       }
   }
 }
 
