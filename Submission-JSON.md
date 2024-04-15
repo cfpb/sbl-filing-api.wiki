@@ -16,7 +16,7 @@
                             "name": "ct_credit_product.invalid_enum_value",
                             "description": "* 'Credit product' must equal 1, 2, 3, 4, 5, 6, 7, 8, 977, or 988.",
                             "severity": "Error",
-                            "type": "single-field"
+                            "scope": "single-field"
                         },
                         "records": [
                             {
@@ -47,7 +47,7 @@
                             "name": "ct_guarantee.invalid_enum_value",
                             "description": "* Each value in 'type of guarantee' (separated by semicolons) \nmust equal 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 977, or 999.\n",
                             "severity": "Error",
-                            "type": "single-field"
+                            "scope": "single-field"
                         },
                         "records": [
                             {
@@ -73,7 +73,7 @@
                             "name": "amount_applied_for.conditional_field_conflict",
                             "description": "* When 'amount applied for: NA/NP flag' does **not** equal \n900 (applicable and reported), 'amount applied for' must be blank.\n* When 'amount applied for: NA/NP flag' equals 900, \n'amount applied for' must **not** be blank.\n",
                             "severity": "Error",
-                            "type": "multi-field"
+                            "scope": "multi-field"
                         },
                         "records": [
                             {
@@ -134,7 +134,7 @@
                             "name": "uid.invalid_uid_lei",
                             "description": "* The first 20 characters of the 'unique identifier' should\nmatch the Legal Entity Identifier (LEI) for the financial institution.\n",
                             "severity": "Warning",
-                            "type": "single-field"
+                            "scope": "single-field"
                         },
                         "records": [
                             {
