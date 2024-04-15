@@ -7,6 +7,41 @@
         {
             #If there are Syntax Errors, there will NOT be any logical errors/warnings
             #If there are Logical Errors/Warnings, there will NOT be any syntax errors
+            "register_errors": {
+                "count": 1,
+                "details": [
+                    {
+                        "validation": {
+                            "id": "E3000",
+                            "name": "uid.duplicates_in_dataset",
+                            "description": "* Any 'unique identifier' may **not** be used in more than one \nrecord within a small business lending application register.\n",
+                            "severity": "Error"
+                        },
+                        "records": [
+                            {
+                                "record_no": 65,
+                                "uid": "123456789TESTBANK12300090",
+                                "fields": [
+                                    {
+                                        "name": "uid",
+                                        "value": "123456789TESTBANK12300090"
+                                    }
+                                ]
+                            },
+                            {
+                                "record_no": 66,
+                                "uid": "123456789TESTBANK12300090",
+                                "fields": [
+                                    {
+                                        "name": "uid",
+                                        "value": "123456789TESTBANK12300090"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
             "syntax_errors": {
                 "count": 3,
                 "details": [
