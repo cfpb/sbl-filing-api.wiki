@@ -6,7 +6,7 @@
     "validation_results":
         {
             #If there are syntax_errors, there will NOT be any logical errors/warnings
-            #If there are logical_errors/warnings, the syntax_errors will be a 0 count with an empty array
+            #If there are logic_errors/warnings, the syntax_errors will be a 0 count with an empty array
             #If there are no errors/warnings, the syntax_errors, logic_errors, and logic_warnings will be 0 with empty array
             "syntax_errors": {
                 "count": 3,
