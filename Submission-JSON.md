@@ -64,7 +64,7 @@
                     }
                 ]
             },
-            "logical_errors": {
+            "logic_errors": {
                 "count": 3,
                 "details": [
                     {
@@ -125,7 +125,7 @@
                     }
                 ]
             },
-            "logical_warnings": {
+            "logic_warnings": {
                 "count": 2,
                 "details": [
                     {
