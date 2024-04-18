@@ -17,7 +17,8 @@
                             "name": "ct_credit_product.invalid_enum_value",
                             "description": "* 'Credit product' must equal 1, 2, 3, 4, 5, 6, 7, 8, 977, or 988.",
                             "severity": "Error",
-                            "scope": "single-field"
+                            "scope": "single-field",
+                            "fig_link": "https://www.consumerfinance.gov/data-research/small-business-lending/filing-instructions-guide/2024-guide/#4.1.6"
                         },
                         "records": [
                             {
