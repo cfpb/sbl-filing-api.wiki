@@ -1,4 +1,7 @@
 Validation JSON from the Client
+
+**NOTE FOR THE FRONTEND**: record_no is indexed by 1, with 1 being the first entry in a SBLAR, 2 being the second, etc.  This does **not** line up with the concept of "row number" as would be seen in Excel, where the headers would be row 1.  Therefore, add 1 to the record_no to get the 'row', as defined by our program.
+
 ```json
 [
   ...
