@@ -10,3 +10,5 @@
   * See sequence [[Sequences ‐ Post Submission]]
   * See sequence [[Sequences ‐ Validate Submission]]
 * `PUT /v1/filing/institutions/{lei}/filings/{period_code}/submissions/{id}/accept` - Accepts a Submission.  This will return the updated [[Submission JSON]]
+* `GET /v1/filing/institutions/{lei}/filings/{period_code}/submissions/latest/report` - returns a csv format report file for the latest Submission validation results.  
+* `GET /v1/filing/institutions/{lei}/filings/{period_code}/submissions/{submission_id}/report` - - returns a csv format report file for the Submission validation results for the passed in id. 
