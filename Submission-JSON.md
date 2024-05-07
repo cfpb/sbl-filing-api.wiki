@@ -167,6 +167,7 @@
             }
         },
     "filename": "sbl-validations-pass_small.csv",
+    "total_records": 3,
     "submitter": {
         "id": 2,
         "user_id": "ABCD-EFGH-1234-5678",
