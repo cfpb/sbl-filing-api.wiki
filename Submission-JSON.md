@@ -13,6 +13,7 @@
             "syntax_errors": {
                 "single_field_count": 3,
                 "multi_field_count": 0, #this will always be zero for syntax errors
+                "register_count": 0, #this will always be zero for syntax errors
                 "details": [
                     {
                         "validation": {
@@ -70,8 +71,9 @@
                 ]
             },
             "logic_errors": {
-                "single_field_count": 2,
+                "single_field_count": 0,
                 "multi_field_count": 1,
+                "register_count": 2,
                 "details": [
                     {
                         "validation": {
@@ -134,6 +136,7 @@
             "logic_warnings": {
                 "single_field_count": 2,
                 "multi_field_count": 0,
+                "register_count": 0,
                 "details": [
                     {
                         "validation": {
