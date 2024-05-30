@@ -11,7 +11,8 @@
             #If there are logic_errors/warnings, the syntax_errors will be a 0 count with an empty array
             #If there are no errors/warnings, the syntax_errors, logic_errors, and logic_warnings will be 0 with empty array
             "syntax_errors": {
-                "count": 3,
+                "single_field_count": 3,
+                "multi_field_count": 0, #this will always be zero for syntax errors
                 "details": [
                     {
                         "validation": {
@@ -69,7 +70,8 @@
                 ]
             },
             "logic_errors": {
-                "count": 3,
+                "single_field_count": 2,
+                "multi_field_count": 1,
                 "details": [
                     {
                         "validation": {
@@ -130,7 +132,8 @@
                 ]
             },
             "logic_warnings": {
-                "count": 2,
+                "single_field_count": 2,
+                "multi_field_count": 0,
                 "details": [
                     {
                         "validation": {
