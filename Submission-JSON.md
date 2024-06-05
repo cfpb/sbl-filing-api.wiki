@@ -22,7 +22,8 @@
                             "description": "* 'Credit product' must equal 1, 2, 3, 4, 5, 6, 7, 8, 977, or 988.",
                             "severity": "Error",
                             "scope": "single-field",
-                            "fig_link": "https://www.consumerfinance.gov/data-research/small-business-lending/filing-instructions-guide/2024-guide/#4.1.6"
+                            "fig_link": "https://www.consumerfinance.gov/data-research/small-business-lending/filing-instructions-guide/2024-guide/#4.1.6",
+                            "truncated": true
                         },
                         "records": [
                             {
@@ -53,7 +54,9 @@
                             "name": "ct_guarantee.invalid_enum_value",
                             "description": "* Each value in 'type of guarantee' (separated by semicolons) \nmust equal 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 977, or 999.\n",
                             "severity": "Error",
-                            "scope": "single-field"
+                            "scope": "single-field",
+                            "fig_link": "https://www.consumerfinance.gov/data-research/small-business-lending/filing-instructions-guide/2024-guide/#4.1.7",
+                            "truncated": false
                         },
                         "records": [
                             {
@@ -81,7 +84,9 @@
                             "name": "amount_applied_for.conditional_field_conflict",
                             "description": "* When 'amount applied for: NA/NP flag' does **not** equal \n900 (applicable and reported), 'amount applied for' must be blank.\n* When 'amount applied for: NA/NP flag' equals 900, \n'amount applied for' must **not** be blank.\n",
                             "severity": "Error",
-                            "scope": "multi-field"
+                            "scope": "multi-field",
+                            "fig_link": "https://www.consumerfinance.gov/data-research/small-business-lending/filing-instructions-guide/2024-guide/#4.1.8",
+                            "truncated": true
                         },
                         "records": [
                             {
@@ -106,7 +111,9 @@
                             "name": "uid.duplicates_in_dataset",
                             "description": "* Any 'unique identifier' may **not** be used in more than one \nrecord within a small business lending application register.\n",
                             "severity": "Error",
-                            "scope": "register"
+                            "scope": "register",
+                            "fig_link": "https://www.consumerfinance.gov/data-research/small-business-lending/filing-instructions-guide/2024-guide/#4.1.9",
+                            "truncated": false
                         },
                         "records": [
                             {
