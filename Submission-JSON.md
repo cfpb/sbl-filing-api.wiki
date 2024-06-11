@@ -23,7 +23,7 @@
                             "severity": "Error",
                             "scope": "single-field",
                             "fig_link": "https://www.consumerfinance.gov/data-research/small-business-lending/filing-instructions-guide/2024-guide/#4.1.6",
-                            "truncated": true
+                            "is_truncated": true
                         },
                         "records": [
                             {
@@ -56,7 +56,7 @@
                             "severity": "Error",
                             "scope": "single-field",
                             "fig_link": "https://www.consumerfinance.gov/data-research/small-business-lending/filing-instructions-guide/2024-guide/#4.1.7",
-                            "truncated": false
+                            "is_truncated": false
                         },
                         "records": [
                             {
@@ -86,7 +86,7 @@
                             "severity": "Error",
                             "scope": "multi-field",
                             "fig_link": "https://www.consumerfinance.gov/data-research/small-business-lending/filing-instructions-guide/2024-guide/#4.1.8",
-                            "truncated": true
+                            "is_truncated": true
                         },
                         "records": [
                             {
@@ -113,7 +113,7 @@
                             "severity": "Error",
                             "scope": "register",
                             "fig_link": "https://www.consumerfinance.gov/data-research/small-business-lending/filing-instructions-guide/2024-guide/#4.1.9",
-                            "truncated": false
+                            "is_truncated": false
                         },
                         "records": [
                             {
