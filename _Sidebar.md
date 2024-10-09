@@ -11,6 +11,7 @@
 - [[Contact Info JSON]]
 - [[Submission JSON]]
 - [[Validation JSON]]
+- [[Voluntary JSON]]
 
 # Endpoints
 - [[Endpoints ‐ Filing Periods]]
