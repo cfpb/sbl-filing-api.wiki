@@ -11,3 +11,5 @@
   * `403 FORBIDDEN` if the user is not associated with the requested LEI, if there is no latest Submission in the CERTIFIED state, or if the Contact Info is not complete.
 * `PUT /v1/filing/institutions/{lei}/filings/{period_code}/institution-snapshot-id` - Updates the institution_snapshot_id in the Filing object.  Expects a [[SnapshotUpdate JSON]] and returns the updated [[Filing JSON]]
   * `403 FORBIDDEN` if the user is not associated with the requested LEI
+* `PUT /v1/filing/institutions/{lei}/filings/{period_code}/is-voluntary` - Updates the is_voluntary field in the Filing object.  Expects a [[Voluntary JSON]] and returns the updated [[Filing JSON]]
+  * `403 FORBIDDEN` if the user is not associated with the requested LEI
