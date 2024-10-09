@@ -4,6 +4,7 @@
   "lei": "123456ABCDEF",
   "filing_period": "2024",
   "institution_snapshot_id": "v1",
+  "is_voluntary": "true",
   "contact_info": {
       "id": 1,
       "first_name": "John",
