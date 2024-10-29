@@ -3,6 +3,7 @@
 ```json
 {
     "id": 14,
+    "counter": 2,
     "state": "SUBMISSION_ACCEPTED",
     "validation_ruleset_version": "0.1.0",
     "validation_results":
